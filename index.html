@@ -151,8 +151,8 @@
     .author-role { font-size:.98rem; color:var(--text-muted); margin:0 0 .85rem; line-height:1.42; }
     .author-meta { list-style:none; padding:0; margin:0 0 1.05rem; font-size:.93rem; color:var(--text-muted); }
     .author-meta li { display:flex; align-items:flex-start; gap:.55rem; margin-bottom:.45rem; }
-    .author-address-link { display:inline-flex; align-items:center; gap:.48rem; color:inherit; text-decoration:none; font-size:.88em; line-height:1.45; }
-    .author-address-pin { width:1.15em; height:1.15em; flex-shrink:0; }
+    .author-address-link { display:inline-block; color:inherit; text-decoration:none; font-size:.88em; line-height:1.45; }
+    .author-address-pin { display:inline-block; vertical-align:-0.16em; width:1.05em; height:1.05em; margin-right:.26em; }
     .sidebar-links { display:flex; flex-direction:column; gap:.5rem; }
     .btn-link { display:inline-flex; align-items:center; gap:.6rem; padding:.48rem .9rem; font-size:.93rem; font-weight:500; border-radius:6px; border:1px solid var(--border); background:rgba(20,25,34,.70); color:var(--text-main); transition:all .15s ease; }
     .btn-link:hover { background:var(--bg-surface-hover); border-color:var(--accent); color:var(--accent); text-decoration:none; }
@@ -237,8 +237,8 @@
       .sidebar { position:static; width:auto; max-height:none; overflow:visible; left:auto; top:auto; padding-bottom:1.5rem; border-bottom:1px solid var(--border); text-align:center; }
       .avatar-wrap { width:155px; height:155px; margin:0 auto 1.1rem; }
       .author-meta li { justify-content:center; }
-      .author-address-link { display:inline-flex; align-items:center; justify-content:center; gap:.45rem; font-size:.88em; text-align:center; max-width:315px; margin:0 auto; }
-      .author-address-pin { width:1.15em; height:1.15em; flex-shrink:0; }
+      .author-address-link { display:inline-block; font-size:.88em; text-align:center; max-width:315px; margin:0 auto; }
+      .author-address-pin { display:inline-block; vertical-align:-0.16em; width:1.05em; height:1.05em; margin-right:.24em; }
       .sidebar-links { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:.42rem; }
       .sidebar-links .btn-link { width:100%; justify-content:center; font-size:.8rem; padding:.38rem .55rem; gap:.42rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
       .sidebar-links .btn-link:first-child { grid-column:1 / -1; width:calc(50% - .21rem); justify-self:center; }
